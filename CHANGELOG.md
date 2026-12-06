@@ -2,6 +2,144 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.24]
+
+### Updated
+
+- **Energized Power** `3.0.11-26.3.x-neoforge` → `3.0.12-26.3.x-neoforge`
+- **Iris Shaders** `1.11.7+mc26.3` → `1.12.3-mc26.3`
+- **Just Enough Items (JEI)** `31.24.0.132` → `31.25.0.136`
+- **NeroColonies** `1.0.0` → `1.2.0`
+- **NeroCompanion** `0.10.2` → `0.11.0`
+- **NeroCreatures** `0.10.0` → `0.11.0`
+- **NeroEconomy** `0.10.0` → `0.11.0`
+- **NeroLogistics** `0.11.0` → `0.12.0`
+- **NeroMaps** `0.4.3` → `1.0.1`
+- **NeroPower** `0.8.0` → `0.9.0`
+- **NeroQuests** `0.8.4` → `0.9.0`
+- **NeroRuins** `0.9.1` → `0.10.0`
+- **NeroSecurity** `0.11.0` → `0.12.0`
+- **NeroSpace** `2.11.0` → `2.12.0`
+- **NeroTech** `0.13.0` → `0.14.0`
+- **NeroTrophies** `0.4.3` → `0.5.0`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
+## [0.1.23]
+
+### Updated
+
+- **Balm** `26.3.0.3` → `26.3.0.4`
+- **Distant Horizons: A Level of Detail mod** `3.3.4-26.3-neoforge` → `3.4.0-26.3-neoforge`
+- **Inventory Essentials** `26.3.0.5` → `26.3.0.6`
+- **NeroAgriculture** `0.11.3` → `0.12.0`
+- **NeroArcade** `0.5.1` → `0.6.0`
+- **NeroColonies** `0.10.3` → `1.0.0`
+- **NeroCompanion** `0.10.1` → `0.10.2`
+- **NeroCreatures** `0.8.2` → `0.10.0`
+- **NeroDecor** `0.11.1` → `0.12.0`
+- **NeroEconomy** `0.9.1` → `0.10.0`
+- **NeroEvents** `0.12.0` → `0.12.1`
+- **NeroFactions** `0.10.2` → `0.10.3`
+- **Neroland Core** `1.26.2` → `1.28.0`
+- **NeroLink** `1.7.1` → `1.7.2`
+- **NeroLogistics** `0.10.1` → `0.11.0`
+- **NeroMaps** `0.4.1` → `0.4.3`
+- **NeroNotes** `0.9.1` → `0.10.0`
+- **NeroPower** `0.7.2` → `0.8.0`
+- **NeroQuests** `0.8.3` → `0.8.4`
+- **NeroRuins** `0.9.0` → `0.9.1`
+- **NeroSecurity** `0.9.1` → `0.11.0`
+- **NeroSpace** `2.7.1` → `2.11.0`
+- **NeroTech** `0.12.2` → `0.13.0`
+- **NeroTrophies** `0.4.2` → `0.4.3`
+- **Waystones** `26.3.0.3` → `26.3.0.4`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
+## [0.1.22]
+
+### Updated
+
+- **KotlinLangForge** `2.20.1-k2.4.21-3.1-neoforge` → `2.20.1-k2.5.0-3.1-neoforge`
+- **NeroAgriculture** `0.11.1` → `0.11.3`
+- **NeroArcade** `0.4.1` → `0.5.1`
+- **NeroColonies** `0.10.1` → `0.10.3`
+- **NeroCompanion** `0.8.1` → `0.10.1`
+- **NeroCreatures** `0.7.2` → `0.8.2`
+- **NeroDecor** `0.10.2` → `0.11.1`
+- **NeroEconomy** `0.8.1` → `0.9.1`
+- **NeroEvents** `0.11.0` → `0.12.0`
+- **NeroFactions** `0.9.1` → `0.10.2`
+- **Neroland Core** `1.26.0` → `1.26.2`
+- **NeroLink** `1.6.1` → `1.7.1`
+- **NeroLogistics** `0.9.2` → `0.10.1`
+- **NeroMaps** `0.4.0` → `0.4.1`
+- **NeroNotes** `0.8.0` → `0.9.1`
+- **NeroPower** `0.7.0` → `0.7.2`
+- **NeroQuests** `0.8.1` → `0.8.3`
+- **NeroRuins** `0.8.0` → `0.9.0`
+- **NeroSecurity** `0.8.1` → `0.9.1`
+- **NeroSpace** `2.6.0` → `2.7.1`
+- **NeroTech** `0.11.0` → `0.12.2`
+- **NeroTrophies** `0.4.0` → `0.4.2`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
+## [0.1.21]
+
+### Updated
+
+- **[EMF] Entity Model Features [Fabric & Forge]** `3.3.12-26.3-neoforge` → `3.3.15-26.3-neoforge`
+- **[ETF] Entity Texture Features - [Fabric & Forge]** `7.2.7-26.3-neoforge` → `7.2.8-26.3-neoforge`
+- **Just Enough Items (JEI)** `31.23.0.130` → `31.24.0.132`
+- **NeroAgriculture** `0.10.0` → `0.11.1`
+- **Neroland Core** `1.25.0` → `1.26.0`
+- **NeroLogistics** `0.9.1` → `0.9.2`
+- **Sophisticated Core** `1.5.43.2503` → `1.5.44.2512`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
+## [0.1.20]
+
+### Updated
+
+- **NeroAgriculture** `0.8.0` → `0.10.0`
+- **NeroArcade** `0.4.0` → `0.4.1`
+- **NeroColonies** `0.9.0` → `0.10.1`
+- **NeroCompanion** `0.8.0` → `0.8.1`
+- **NeroCreatures** `0.7.0` → `0.7.2`
+- **NeroDecor** `0.10.0` → `0.10.2`
+- **NeroEconomy** `0.8.0` → `0.8.1`
+- **NeroEvents** `0.10.0` → `0.11.0`
+- **NeroFactions** `0.9.0` → `0.9.1`
+- **Neroland Core** `1.23.0` → `1.25.0`
+- **NeroLink** `1.6.0` → `1.6.1`
+- **NeroLogistics** `0.9.0` → `0.9.1`
+- **NeroMaps** `0.3.0` → `0.4.0`
+- **NeroPower** `0.6.0` → `0.7.0`
+- **NeroQuests** `0.7.0` → `0.8.1`
+- **NeroRuins** `0.7.0` → `0.8.0`
+- **NeroSecurity** `0.8.0` → `0.8.1`
+- **NeroSpace** `2.5.0` → `2.6.0`
+- **NeroTech** `0.10.0` → `0.11.0`
+- **NeroTrophies** `0.3.0` → `0.4.0`
+- **Puzzles Lib** `v26.3.18-mc26.3.x-neoforge` → `v26.3.19-mc26.3.x-neoforge`
+- **Sophisticated Core** `1.5.42.2499` → `1.5.43.2503`
+- **Zoomify** `2.17.0+mc26.3-universal` → `2.17.1-mc26.3-universal`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
 ## [0.1.19]
 
 - Maintenance release; no mod changes.
