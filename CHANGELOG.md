@@ -2,6 +2,12 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.25]
+
+### Fixed
+
+- Fixed a client crash when entering a world with Iris Shaders 1.12.3 by moving the pinned Sodium version from 0.9.3-beta.3 to 0.9.3-beta.5.
+
 ## [0.1.24]
 
 ### Updated
