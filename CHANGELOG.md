@@ -2,6 +2,65 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.27]
+
+### Updated
+
+- **Distant Horizons: A Level of Detail mod** `3.4.0-26.3-neoforge` → `3.4.1-26.3-neoforge`
+- **Dynamic FPS** `3.11.10+minecraft-26.3.0-neoforge` → `3.11.11-minecraft-26.3.0-neoforge`
+- **[EMF] Entity Model Features [Fabric & Forge]** `3.3.15-26.3-neoforge` → `3.3.16-26.3-neoforge`
+- **[ETF] Entity Texture Features - [Fabric & Forge]** `7.2.8-26.3-neoforge` → `7.2.9-26.3-neoforge`
+- **KotlinLangForge** `2.20.1-k2.5.0-3.1-neoforge` → `2.20.2-k2.5.0-3.1-neoforge`
+- **MezzConfig** `0.7.1-standalone` → `0.7.3-standalone`
+- **NeroAgriculture** `0.12.0` → `0.14.3`
+- **NeroArcade** `0.6.0` → `0.8.3`
+- **NeroColonies** `1.2.0` → `1.3.4`
+- **NeroCompanion** `0.11.0` → `0.12.3`
+- **NeroCreatures** `0.11.0` → `0.12.3`
+- **NeroDecor** `0.12.0` → `0.14.3`
+- **NeroEconomy** `0.11.0` → `0.12.1`
+- **NeroEvents** `0.12.1` → `0.14.3`
+- **NeroFactions** `0.10.3` → `0.12.2`
+- **Neroland Core** `1.29.0` → `1.32.1`
+- **NeroLink** `1.7.2` → `1.8.2`
+- **NeroLogistics** `0.12.0` → `0.13.2`
+- **NeroMaps** `1.0.1` → `1.1.3`
+- **NeroNotes** `0.10.0` → `0.11.1`
+- **NeroPower** `0.9.0` → `0.10.3`
+- **NeroQuests** `0.9.0` → `0.10.2`
+- **NeroRuins** `0.10.0` → `0.12.2`
+- **NeroSecurity** `0.12.0` → `0.13.2`
+- **NeroSpace** `2.13.0` → `2.15.2`
+- **NeroTech** `0.14.0` → `0.15.1`
+- **NeroTrophies** `0.5.0` → `0.6.2`
+- **Not Enough Animations** `1.12.7-mc26.3` → `1.12.8-mc26.3`
+- **Skin Layers 3D** `1.11.4-mc26.3` → `1.12.0-mc26.3`
+- **Sophisticated Backpacks** `3.26.26.2276` → `3.26.27.2287`
+- **Sophisticated Core** `1.5.46.2520` → `1.5.48.2535`
+- **Sound Physics Remastered** `1.5.4-26.3` → `1.5.5-26.3`
+- **spark** `1.10.187-neoforge` → `1.10.199-neoforge`
+- **Structure Essentials** `5.1` → `5.2`
+- **YetAnotherConfigLib** `v3-3.9.7+26.3-neoforge` → `v3-3.9.12-26.3-neoforge`
+- **Zoomify** `2.17.1-mc26.3-universal` → `2.17.2-mc26.3-universal`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
+## [0.1.26]
+
+### Updated
+
+- **Energized Power** `3.0.12-26.3.x-neoforge` → `3.0.13-26.3.x-neoforge`
+- **Neroland Core** `1.28.0` → `1.29.0`
+- **NeroSpace** `2.12.0` → `2.13.0`
+- **Sophisticated Backpacks** `3.26.23.2266` → `3.26.26.2276`
+- **Sophisticated Core** `1.5.44.2512` → `1.5.46.2520`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
 ## [0.1.25]
 
 ### Fixed
