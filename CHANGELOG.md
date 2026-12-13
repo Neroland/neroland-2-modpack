@@ -2,6 +2,38 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.28]
+
+### Added
+
+- **NeroShips** `0.1.0-beta.2`
+
+### Updated
+
+- **NeroAgriculture** `0.14.3` → `0.16.0`
+- **NeroArcade** `0.8.3` → `0.8.4`
+- **NeroColonies** `1.3.4` → `1.5.0`
+- **NeroCompanion** `0.12.3` → `0.13.0`
+- **NeroCreatures** `0.12.3` → `0.12.5`
+- **NeroDecor** `0.14.3` → `0.14.5`
+- **NeroEconomy** `0.12.1` → `0.13.1`
+- **NeroEvents** `0.14.3` → `0.15.0`
+- **Neroland Core** `1.32.1` → `1.35.1`
+- **NeroLogistics** `0.13.2` → `0.15.0`
+- **NeroMaps** `1.1.3` → `1.3.0`
+- **NeroPower** `0.10.3` → `0.11.0`
+- **NeroQuests** `0.10.2` → `0.10.3`
+- **NeroRuins** `0.12.2` → `0.13.1`
+- **NeroSecurity** `0.13.2` → `0.15.1`
+- **NeroSpace** `2.15.2` → `2.19.0`
+- **NeroTech** `0.15.1` → `0.17.0`
+- **NeroTrophies** `0.6.2` → `0.7.1`
+- **Sophisticated Backpacks** `3.26.27.2287` → `3.26.29.2294`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
 ## [0.1.27]
 
 ### Updated
