@@ -2,6 +2,85 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.31]
+
+### Fixed
+
+- Crash a few seconds after entering a new world, or when taking a screenshot (`Couldn't perform copyTobuffer for texture Main / Color: GL error 1282`). Rolled **Distant Horizons** back to `3.4.0` and pinned it until a fixed release is out.
+
+### Updated
+
+- **Distant Horizons** `3.4.1-26.3` → `3.4.0-26.3` (downgrade, pinned)
+
+## [0.1.30]
+
+### Updated
+
+- **Cupboard** `4.3` → `4.4`
+- **MezzConfig** `0.7.4-standalone` → `0.7.5-standalone`
+- **NeroAgriculture** `0.16.1` → `0.16.2`
+- **NeroArcade** `0.8.5` → `0.8.6`
+- **NeroColonies** `1.5.2` → `1.6.0`
+- **NeroCompanion** `0.13.1` → `0.13.2`
+- **NeroCreatures** `0.12.6` → `0.12.7`
+- **NeroDecor** `0.14.6` → `0.14.7`
+- **NeroEconomy** `0.13.2` → `0.13.3`
+- **NeroEvents** `0.16.0` → `0.16.2`
+- **NeroFactions** `0.12.3` → `0.12.5`
+- **Neroland Core** `1.35.2` → `1.36.0`
+- **NeroLogistics** `0.15.1` → `0.15.2`
+- **NeroMaps** `1.3.2` → `1.3.4`
+- **NeroNotes** `0.11.2` → `0.11.3`
+- **NeroPower** `0.11.1` → `0.11.2`
+- **NeroQuests** `0.10.4` → `0.10.6`
+- **NeroRuins** `0.13.2` → `0.13.4`
+- **NeroSecurity** `0.15.3` → `0.15.4`
+- **NeroShips** `0.1.0-beta.5` → `0.1.0-beta.8`
+- **NeroSpace** `2.19.3` → `2.20.0`
+- **NeroTech** `0.17.1` → `0.17.2`
+- **NeroTrophies** `0.7.2` → `0.7.4`
+- **Sophisticated Core** `1.5.48.2535` → `1.5.52.2542`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
+## [0.1.29]
+
+### Updated
+
+- **Accelerated Decay** `26.3.0.1` → `26.3.0.2`
+- **[ETF] Entity Texture Features - [Fabric & Forge]** `7.2.9-26.3-neoforge` → `7.2.10-26.3-neoforge`
+- **ImmediatelyFast** `1.17.1+26.3` → `1.17.2-26.3`
+- **MezzConfig** `0.7.3-standalone` → `0.7.4-standalone`
+- **NeroAgriculture** `0.16.0` → `0.16.1`
+- **NeroArcade** `0.8.4` → `0.8.5`
+- **NeroColonies** `1.5.0` → `1.5.2`
+- **NeroCompanion** `0.13.0` → `0.13.1`
+- **NeroCreatures** `0.12.5` → `0.12.6`
+- **NeroDecor** `0.14.5` → `0.14.6`
+- **NeroEconomy** `0.13.1` → `0.13.2`
+- **NeroEvents** `0.15.0` → `0.16.0`
+- **NeroFactions** `0.12.2` → `0.12.3`
+- **Neroland Core** `1.35.1` → `1.35.2`
+- **NeroLink** `1.8.2` → `1.8.4`
+- **NeroLogistics** `0.15.0` → `0.15.1`
+- **NeroMaps** `1.3.0` → `1.3.2`
+- **NeroNotes** `0.11.1` → `0.11.2`
+- **NeroPower** `0.11.0` → `0.11.1`
+- **NeroQuests** `0.10.3` → `0.10.4`
+- **NeroRuins** `0.13.1` → `0.13.2`
+- **NeroSecurity** `0.15.1` → `0.15.3`
+- **NeroShips** `0.1.0-beta.2` → `0.1.0-beta.5`
+- **NeroSpace** `2.19.0` → `2.19.3`
+- **NeroTech** `0.17.0` → `0.17.1`
+- **NeroTrophies** `0.7.1` → `0.7.2`
+- **Particle Rain** `4.0.4-26.3-neoforge` → `4.0.5-26.3-neoforge`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
 ## [0.1.28]
 
 ### Added
