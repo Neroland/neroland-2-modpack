@@ -2,6 +2,12 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.34]
+
+### Other changes
+
+- Set the NeroLink relay to its nerolandmc.net address
+
 ## [0.1.33]
 
 ### Added
