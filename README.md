@@ -1,7 +1,7 @@
 # Neroland 2
 
 The official repository and issue tracker for **Neroland 2** — a curated sci-fi
-modpack for **Minecraft 26.3** on **NeoForge**.
+modpack for **Minecraft 26.3** on **NeoForge**, with a **Fabric** edition.
 
 Built around the Neroland mods — industrialise, automate, and blast off to alien
 worlds — rounded out with a small, hand-picked set of community mods for the
@@ -14,7 +14,7 @@ quality-of-life and exploration essentials. Curated, not kitchen-sink.
 Easiest route is the CurseForge app: search for **Neroland 2**,
 click **Install**, then **Play**.
 
-**Requirements:** Minecraft 26.3 · NeoForge · 6 GB RAM allocated recommended ·
+**Requirements:** Minecraft 26.3 · NeoForge (or Fabric for the Fabric edition) · 6 GB RAM allocated recommended ·
 a modern quad-core CPU.
 
 ## Hosting a dedicated server
@@ -22,7 +22,11 @@ a modern quad-core CPU.
 Download `Neroland-2-<version>-server.zip` from the matching [GitHub release](https://github.com/Neroland/neroland-2-modpack/releases).
 Extract it into a new directory, then run `.\startserver.bat` on Windows or
 `bash startserver.sh` on Linux. The launcher uses Java 25 to install the pinned
-mods and NeoForge. Use the same Neroland 2 version on the client.
+mods and the mod loader. Use the same Neroland 2 version on the client.
+
+The Fabric edition has its own releases, tagged `fabric-v<version>`, with a
+`Neroland-2-Fabric-<version>-server.zip`. See
+[the wiki](https://nerolandmc.net/wiki) for what differs.
 
 ## What's inside
 

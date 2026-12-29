@@ -2,6 +2,42 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.35]
+
+### Added
+
+- **NeroCoasters** `1.0.0`
+
+### Updated
+
+- **Chat Heads** `1.3.3-26.3` → `1.3.8-26.3`
+- **NeroAgriculture** `0.18.0` → `0.20.0`
+- **NeroArcade** `0.10.0` → `0.11.1`
+- **NeroColonies** `1.8.0` → `1.10.1`
+- **NeroCompanion** `0.15.0` → `0.16.0`
+- **NeroCreatures** `0.14.0` → `0.16.1`
+- **NeroDecor** `0.16.0` → `0.16.1`
+- **NeroEvents** `0.18.0` → `0.19.1`
+- **NeroFactions** `0.14.0` → `0.15.0`
+- **Neroland Core** `1.37.4` → `1.39.2`
+- **NeroLink** `1.9.1` → `1.9.2`
+- **NeroLogistics** `0.17.0` → `0.20.0`
+- **NeroMaps** `1.5.0` → `1.5.1`
+- **NeroPower** `0.13.0` → `0.14.2`
+- **NeroQuests** `0.12.0` → `0.13.0`
+- **NeroRuins** `0.15.0` → `0.16.1`
+- **NeroSecurity** `0.17.0` → `0.18.0`
+- **NeroShips** `0.1.0-beta.17` → `0.3.0`
+- **NeroSpace** `2.21.1` → `2.24.0`
+- **NeroStorage** `0.1.0-beta.2` → `0.1.0`
+- **NeroTech** `0.19.0` → `0.21.0`
+- **Sophisticated Backpacks** `3.26.30.2302` → `3.26.32.2314`
+- **Sophisticated Core** `1.5.53.2547` → `1.5.55.2556`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
 ## [0.1.34]
 
 ### Other changes
