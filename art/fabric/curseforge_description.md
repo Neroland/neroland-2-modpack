@@ -4,7 +4,7 @@
 
 ![The Neroland 2 Fabric Edition logo](https://raw.githubusercontent.com/Neroland/neroland-2-modpack/main/art/fabric/logo/neroland2_fabric_logo.gif)
 
-This is the Fabric edition of [Neroland 2](https://www.curseforge.com/minecraft/modpacks/neroland-2). It has the same 24 Nero mods as the NeoForge edition, with well-known community mods around them for smooth performance, wide views and an easy inventory.
+This is the Fabric edition of [Neroland 2](https://www.curseforge.com/minecraft/modpacks/neroland-2). It has the same 25 Nero mods as the NeoForge edition, with well-known community mods around them for smooth performance, wide views and an easy inventory.
 
 ## Why you'll want it
 
