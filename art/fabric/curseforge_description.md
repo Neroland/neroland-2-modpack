@@ -51,7 +51,7 @@ This is the Fabric edition of [Neroland 2](https://www.curseforge.com/minecraft/
 - [NeroLink app](https://nerolandmc.net/nerolink/)
 - [Neroland 2 for NeoForge](https://www.curseforge.com/minecraft/modpacks/neroland-2)
 
-**Privacy:** the Nero mods send anonymous crash reports, never your name, IP address or coordinates. Each one can be turned off with `telemetryEnabled=false` in that mod's file in the `config` folder.
+**Privacy:** the Nero mods send anonymous crash reports, never your name, IP address or coordinates. Each one can be turned off with `telemetryEnabled=false` in that mod's file in the `config` folder. Neroland Core also reports when the pack doesn't start, whichever mod causes it, and never what happens after you join a world; turn that off with `enabled=false` in `config/neroland-2-reports.properties`.
 
 **License:** the pack is source-available under the [Neroland 2 Modpack License](https://github.com/Neroland/neroland-2-modpack/blob/main/LICENSE), All Rights Reserved. Every mod keeps its own license, and thank you to all the mod authors whose work is in this pack.
 

@@ -2,6 +2,13 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.39]
+
+### Added
+
+- Every release is now started once before it goes out. A pack that doesn't reach the main menu is not released
+- With Neroland Core 1.43.0 and newer, the pack tells us when it doesn't start, whichever mod is the cause. Only problems from before you join a world are sent, without any personal data. To switch it off, set `enabled=false` in `config/neroland-2-reports.properties`
+
 ## [0.1.38]
 
 ### Added
