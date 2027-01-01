@@ -2,6 +2,51 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.38]
+
+### Added
+
+- **Shwg Config** `0.3.1-alpha.1`
+
+### Fixed
+
+- The game starts again. Smooth Swapping 2.0.0 needs the library Shwg Config, which 0.1.37 left out
+
+## [0.1.37]
+
+### Updated
+
+- **NeroAgriculture** `0.20.0` → `0.21.0`
+- **NeroArcade** `0.11.1` → `0.12.0`
+- **NeroCoasters** `1.0.0` → `1.1.1`
+- **NeroColonies** `1.10.1` → `1.12.0`
+- **NeroCompanion** `0.16.0` → `0.17.1`
+- **NeroCreatures** `0.16.1` → `0.18.0`
+- **NeroDecor** `0.16.1` → `0.17.0`
+- **NeroEconomy** `0.15.0` → `0.16.0`
+- **NeroEvents** `0.19.1` → `0.20.0`
+- **NeroFactions** `0.15.0` → `0.16.0`
+- **Neroland Core** `1.39.2` → `1.41.1`
+- **NeroLogistics** `0.20.0` → `0.21.0`
+- **NeroMaps** `1.5.1` → `1.6.0`
+- **NeroNotes** `0.13.0` → `0.14.0`
+- **NeroPower** `0.14.2` → `0.15.0`
+- **NeroQuests** `0.13.0` → `0.14.0`
+- **NeroRuins** `0.16.1` → `0.17.0`
+- **NeroSecurity** `0.18.0` → `0.19.0`
+- **NeroShips** `0.3.0` → `0.5.0`
+- **NeroSpace** `2.24.0` → `2.25.2`
+- **NeroStorage** `0.1.0` → `0.2.0`
+- **NeroTech** `0.21.0` → `0.22.0`
+- **NeroTrophies** `0.9.0` → `0.10.0`
+- **Smooth Swapping** `0.9.11-26.3-neoforge` → `2.0.0-mc26.3`
+- **Sophisticated Backpacks** `3.26.32.2314` → `3.26.34.2327`
+- **Sophisticated Core** `1.5.55.2556` → `1.5.56.2576`
+
+### Other changes
+
+- Automatic mod and NeoForge maintenance
+
 ## [0.1.36]
 
 - Maintenance release; no mod changes.
