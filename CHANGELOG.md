@@ -2,6 +2,17 @@
 
 All notable changes to Neroland 2 are documented here.
 
+## [0.1.40]
+
+### Added
+
+- The official Neroland 2 server is in your Multiplayer list. Delete it if you don't want it; it won't come back
+- **Crash reports.** When the pack doesn't start, the problem is now reported to us, whichever mod is the cause. Only problems from before you join a world are sent, without any personal data. To switch it off, set `enabled=false` in `config/neroland-2-reports.properties`
+
+### Updated
+
+- **Neroland Core** `1.41.1` → `1.43.0`
+
 ## [0.1.39]
 
 ### Added
